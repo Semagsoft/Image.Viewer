@@ -1,0 +1,12 @@
+﻿<Window x:Class="AboutDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="About" Height="240" Width="320" Icon="about.ico" ShowInTaskbar="False" WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Background="#7BFFFFFF">
+        <Button Content="_OK" Height="23" HorizontalAlignment="Right" Margin="0,0,12,12" Name="OKButton" VerticalAlignment="Bottom" Width="75" IsCancel="True" IsDefault="True" />
+        <Label Content="App Name" Height="32" Margin="12,12,50,0" Name="NameLabel" VerticalAlignment="Top" FontSize="16" />
+        <Image Height="48" Name="Image1" Source="../imageviewer.ico"  Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Right" Width="48" Margin="0,12,12,0" />
+        <Button Content="Online _Help" Height="23" HorizontalAlignment="Left" Margin="10,0,0,40" Name="HelpButton" VerticalAlignment="Bottom" Width="75" />
+        <Button Content="_Website" Height="23" HorizontalAlignment="Left" Margin="10,0,0,12" Name="WebsiteButton" VerticalAlignment="Bottom" Width="75" />
+        <Label Content="App Version" Height="28" Margin="12,50,50,0" Name="VersionLabel" VerticalAlignment="Top" />
+        <Label Content="App Copyright" Height="28" Margin="12,84,50,0" Name="CopyrightLabel" VerticalAlignment="Top" />
+    </Grid>
+</Window>
